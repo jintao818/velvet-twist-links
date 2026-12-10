@@ -1,0 +1,389 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0, maximum-scale=1.0" />
+  <title>Velvet Twist — Official Full Short Drama Episodes</title>
+  <meta name="description" content="Watch official full HD short drama episodes — enter your 6-digit Drama ID or tap any series below to stream instantly on ShortMax, GoodShort, NetShort & DramaBox." />
+  <meta property="og:title" content="Velvet Twist — Watch Official Full Episodes Now" />
+  <meta property="og:description" content="Enter your Drama ID or tap below for instant official HD streaming (First 8 Episodes Free Preview)." />
+  <style>
+    :root {
+      --bg: #0b0609;
+      --card: rgba(28, 14, 21, 0.9);
+      --card-border: rgba(212, 168, 83, 0.28);
+      --gold: #e6c16c;
+      --gold-dim: #b58d3d;
+      --crimson: #b81d38;
+      --crimson-glow: #e12648;
+      --text: #f7f1ec;
+      --muted: #bba9b1;
+      --emerald: #34d399;
+    }
+    * { box-sizing: border-box; margin: 0; padding: 0; }
+    body {
+      font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, "Helvetica Neue", Arial, sans-serif;
+      background:
+        radial-gradient(ellipse at top center, rgba(168, 20, 48, 0.36) 0%, transparent 56%),
+        radial-gradient(ellipse at bottom right, rgba(212, 168, 83, 0.14) 0%, transparent 50%),
+        var(--bg);
+      color: var(--text);
+      min-height: 100vh;
+      padding: 22px 15px 48px;
+      line-height: 1.45;
+    }
+    .wrap { max-width: 480px; margin: 0 auto; }
+    .hero { text-align: center; margin-bottom: 16px; }
+    .emblem {
+      width: 72px; height: 72px; margin: 0 auto 10px;
+      border-radius: 50%;
+      background: radial-gradient(circle at 35% 30%, #4d0a1a, #170409 78%);
+      border: 2px solid var(--gold);
+      box-shadow: 0 0 28px rgba(225, 38, 72, 0.38), inset 0 0 12px rgba(230, 193, 108, 0.25);
+      display: flex; flex-direction: column; align-items: center; justify-content: center;
+      font-family: Georgia, "Times New Roman", serif;
+      color: var(--gold);
+    }
+    .emblem .crown { font-size: 12px; line-height: 1; margin-bottom: 1px; }
+    .emblem .vt { font-size: 26px; font-weight: 700; letter-spacing: 2px; line-height: 1; }
+    h1 {
+      font-family: Georgia, "Times New Roman", serif;
+      font-size: 23px; letter-spacing: 0.6px; color: var(--gold);
+      margin-bottom: 4px;
+    }
+    .tagline { font-size: 13px; color: var(--muted); max-width: 390px; margin: 0 auto 10px; }
+    .pill-live {
+      display: inline-flex; align-items: center; gap: 6px;
+      background: rgba(184, 29, 56, 0.22);
+      border: 1px solid rgba(225, 38, 72, 0.55);
+      color: #ffd8df; font-size: 11.5px; font-weight: 600;
+      padding: 4px 12px; border-radius: 999px;
+      letter-spacing: 0.2px;
+    }
+    .dot { width: 7px; height: 7px; border-radius: 50%; background: #ff3b5c; box-shadow: 0 0 8px #ff3b5c; }
+    .finder-box {
+      background: rgba(40, 16, 27, 0.92);
+      border: 1.5px solid rgba(230, 193, 108, 0.55);
+      border-radius: 14px;
+      padding: 11px 12px;
+      margin-bottom: 16px;
+      box-shadow: 0 8px 22px rgba(0, 0, 0, 0.38);
+    }
+    .finder-label {
+      font-size: 11.5px; font-weight: 700; color: var(--gold);
+      margin-bottom: 7px; display: flex; justify-content: space-between; align-items: center;
+    }
+    .finder-label span.free-note { color: var(--emerald); font-weight: 600; font-size: 11px; }
+    .finder-row { display: flex; gap: 8px; }
+    .finder-input {
+      flex: 1; background: rgba(11, 6, 9, 0.85); color: #fff;
+      border: 1px solid rgba(255, 255, 255, 0.2); border-radius: 9px;
+      padding: 9px 11px; font-size: 14px; outline: none;
+    }
+    .finder-input:focus { border-color: var(--gold); }
+    .finder-chips {
+      display: flex; gap: 6px; flex-wrap: wrap; margin-top: 8px;
+    }
+    .q-chip {
+      font-size: 11px; color: #f5e6c8; background: rgba(230, 193, 108, 0.13);
+      border: 1px solid rgba(230, 193, 108, 0.34); border-radius: 999px;
+      padding: 3px 9px; cursor: pointer;
+    }
+    .q-chip:hover, .q-chip.active { background: var(--gold); color: #1a0810; font-weight: 700; }
+    .section-title {
+      font-size: 11.5px; text-transform: uppercase; letter-spacing: 1.6px;
+      color: var(--gold-dim); margin: 16px 0 10px 4px; font-weight: 700;
+    }
+    .card {
+      background: var(--card);
+      border: 1px solid var(--card-border);
+      border-radius: 16px;
+      padding: 15px 15px 14px;
+      margin-bottom: 12px;
+      box-shadow: 0 10px 26px rgba(0, 0, 0, 0.42);
+      transition: transform 0.16s ease, border-color 0.16s ease, box-shadow 0.2s ease;
+    }
+    .card.featured {
+      border-color: rgba(230, 193, 108, 0.68);
+      background: linear-gradient(145deg, rgba(58, 12, 26, 0.92), rgba(20, 9, 15, 0.95));
+    }
+    .card.pinned-match {
+      border: 2px solid var(--emerald);
+      box-shadow: 0 0 26px rgba(52, 211, 153, 0.32);
+    }
+    .card:hover { transform: translateY(-2px); border-color: var(--gold); }
+    .meta-row {
+      display: flex; align-items: center; justify-content: space-between;
+      gap: 8px; margin-bottom: 6px; flex-wrap: wrap;
+    }
+    .badge {
+      font-size: 11px; font-weight: 700; padding: 3px 8px; border-radius: 6px;
+      letter-spacing: 0.3px;
+    }
+    .b-hot { background: linear-gradient(90deg, #d91e41, #f06529); color: #fff; }
+    .b-app { background: rgba(230, 193, 108, 0.14); color: var(--gold); border: 1px solid rgba(230, 193, 108, 0.35); }
+    .b-free { background: rgba(52, 211, 153, 0.14); color: var(--emerald); border: 1px solid rgba(52, 211, 153, 0.35); }
+    .id-chip {
+      font-size: 11.5px; color: #e9d9e0; background: rgba(255,255,255,0.07);
+      border: 1px solid rgba(255,255,255,0.14); border-radius: 6px;
+      padding: 2px 8px; cursor: pointer;
+    }
+    .id-chip:active { background: rgba(230, 193, 108, 0.25); }
+    .drama-title { font-size: 16px; font-weight: 700; color: #fff; margin-bottom: 4px; }
+    .hook { font-size: 12.5px; color: var(--muted); margin-bottom: 11px; }
+    .cta {
+      display: flex; align-items: center; justify-content: center; gap: 8px;
+      width: 100%; text-decoration: none;
+      background: linear-gradient(90deg, var(--crimson), var(--crimson-glow));
+      color: #fff; font-weight: 700; font-size: 14px;
+      padding: 11px 14px; border-radius: 10px;
+      box-shadow: 0 4px 16px rgba(225, 38, 72, 0.38);
+      transition: filter 0.15s ease;
+    }
+    .cta:hover { filter: brightness(1.1); }
+    .cta.secondary {
+      background: linear-gradient(90deg, #2a1720, #3a1a27);
+      border: 1px solid rgba(230, 193, 108, 0.45);
+      color: var(--gold);
+      box-shadow: none;
+    }
+    .channels {
+      display: grid; grid-template-columns: 1fr 1fr; gap: 10px; margin-top: 10px;
+    }
+    .ch-btn {
+      text-decoration: none; text-align: center; font-size: 12.5px; font-weight: 600;
+      padding: 10px 8px; border-radius: 10px;
+      background: rgba(255,255,255,0.05);
+      border: 1px solid rgba(255,255,255,0.12);
+      color: var(--text);
+    }
+    .ch-btn:hover { border-color: var(--gold); color: var(--gold); }
+    footer {
+      text-align: center; font-size: 11.5px; color: #846f78;
+      margin-top: 24px;
+    }
+    .toast {
+      position: fixed; bottom: 20px; left: 50%; transform: translateX(-50%);
+      background: rgba(230, 193, 108, 0.96); color: #1a0a10;
+      font-weight: 700; font-size: 12.5px; padding: 8px 16px; border-radius: 999px;
+      opacity: 0; pointer-events: none; transition: opacity 0.2s ease;
+      z-index: 50;
+    }
+    .toast.show { opacity: 1; }
+  </style>
+</head>
+<body>
+  <main class="wrap">
+    <header class="hero">
+      <div class="emblem">
+        <span class="crown">♛</span>
+        <span class="vt">VT</span>
+      </div>
+      <h1>Velvet Twist</h1>
+      <p class="tagline">Official HD Full Episodes — Billionaire Romance, Secret Heiress Revenge &amp; Mafia Twists</p>
+      <span class="pill-live"><span class="dot"></span> Official Licensed Links · First 8 Episodes Free</span>
+    </header>
+
+    <section class="finder-box" aria-label="Quick Drama ID Finder">
+      <div class="finder-label">
+        <span>🔎 Saw a clip? Jump by Drama ID or Title</span>
+        <span class="free-note">✓ Instant Free Preview</span>
+      </div>
+      <div class="finder-row">
+        <input id="drama-search" class="finder-input" type="search" inputmode="search" placeholder="Enter ID (e.g. 854469, 897593) or title..." autocomplete="off" />
+      </div>
+      <div class="finder-chips">
+        <button type="button" class="q-chip" data-jump="854469">#854469 President's Daughter</button>
+        <button type="button" class="q-chip" data-jump="897593">#897593 5 Mafia Brothers</button>
+        <button type="button" class="q-chip" data-jump="854465">#854465 Mating Day</button>
+        <button type="button" class="q-chip" data-jump="897601">#897601 $1B Mafia Don</button>
+      </div>
+    </section>
+
+    <div class="section-title">🔥 Trending Most-Watched Tonight</div>
+    <div id="cards-primary">
+      <article class="card featured" data-drama-id="854469" data-network="dramacps">
+        <div class="meta-row">
+          <div><span class="badge b-hot">#1 TRENDING</span> <span class="badge b-app">GoodShort</span> <span class="badge b-free">Ep 1–8 Free</span></div>
+          <button class="id-chip" onclick="copyId('854469')">ID: 854469 · Copy</button>
+        </div>
+        <h2 class="drama-title">The President's Daughter Strikes Back</h2>
+        <p class="hook">Humiliated at her own White House engagement — she calls off the wedding and takes back everything.</p>
+        <a class="cta" data-drama-cta="854469" data-kind="p4_dramacps" href="https://r.reelsgo.tv/-ULR4WG9gE2L" target="_blank" rel="noopener">▶ Watch Free Preview on GoodShort</a>
+      </article>
+
+      <article class="card featured" data-drama-id="897593" data-network="dramacps">
+        <div class="meta-row">
+          <div><span class="badge b-hot">#2 VIRAL</span> <span class="badge b-app">ShortMax</span> <span class="badge b-free">Ep 1–8 Free</span></div>
+          <button class="id-chip" onclick="copyId('897593')">ID: 897593 · Copy</button>
+        </div>
+        <h2 class="drama-title">Don't Mess With the Five Mafia Brothers' Baby Sister</h2>
+        <p class="hook">Framed for stealing a $3M diamond — until her 5 billionaire Mafia brothers pull up outside.</p>
+        <a class="cta" data-drama-cta="897593" data-kind="p4_dramacps" href="https://r.reelsgo.tv/n7psVoiRG3h8" target="_blank" rel="noopener">▶ Watch Free Preview on ShortMax</a>
+      </article>
+
+      <article class="card" data-drama-id="854465" data-network="dramacps">
+        <div class="meta-row">
+          <div><span class="badge b-app">GoodShort</span> <span class="badge b-free">Ep 1–8 Free</span></div>
+          <button class="id-chip" onclick="copyId('854465')">ID: 854465 · Copy</button>
+        </div>
+        <h2 class="drama-title">Rejected on Her Mating Day</h2>
+        <p class="hook">Arrived pregnant to her Luna bonding ceremony — only to see her Alpha mate crowning her sister.</p>
+        <a class="cta" data-drama-cta="854465" data-kind="p4_dramacps" href="https://r.reelsgo.tv/VF6776hiVQAQ" target="_blank" rel="noopener">▶ Watch Free Preview on GoodShort</a>
+      </article>
+
+      <article class="card" data-drama-id="897601" data-network="dramacps">
+        <div class="meta-row">
+          <div><span class="badge b-app">ShortMax</span> <span class="badge b-free">Ep 1–8 Free</span></div>
+          <button class="id-chip" onclick="copyId('897601')">ID: 897601 · Copy</button>
+        </div>
+        <h2 class="drama-title">A Billion to Leave, the Don Begs to Stay</h2>
+        <p class="hook">Paid $1B to walk away — 6 years later their 6-year-old son betrays his Mafia Don dad on FaceTime.</p>
+        <a class="cta" data-drama-cta="897601" data-kind="p4_dramacps" href="https://r.reelsgo.tv/n-m_TznWbgbT" target="_blank" rel="noopener">▶ Watch Free Preview on ShortMax</a>
+      </article>
+
+      <article class="card" data-drama-id="873706" data-network="dramacps">
+        <div class="meta-row">
+          <div><span class="badge b-app">NetShort</span> <span class="badge b-free">Ep 1–8 Free</span></div>
+          <button class="id-chip" onclick="copyId('873706')">ID: 873706 · Copy</button>
+        </div>
+        <h2 class="drama-title">Pregnant Bride, Billionaire Groom</h2>
+        <p class="hook">Woke up pregnant by Manhattan's coldest CEO — then tore up his $1,000,000 marriage contract.</p>
+        <a class="cta" data-drama-cta="873706" data-kind="p4_dramacps" href="https://r.reelsgo.tv/UF95Nzd_vIMW" target="_blank" rel="noopener">▶ Watch Free Preview on NetShort</a>
+      </article>
+    </div>
+
+    <div class="section-title">🎬 Classic Fan Favorites</div>
+    <div id="cards-secondary">
+      <article class="card" data-drama-id="9180736" data-network="rsboost">
+        <div class="meta-row">
+          <div><span class="badge b-app">ReelShort</span></div>
+          <button class="id-chip" onclick="copyId('9180736')">ID: 9180736 · Copy</button>
+        </div>
+        <h2 class="drama-title">The Double Life of My Billionaire Husband</h2>
+        <p class="hook">Married a "broke" stranger to save her family — unaware he owns the entire city.</p>
+        <a class="cta secondary" data-drama-cta="9180736" data-kind="p4_rsboost" href="https://reelslink.com/cps/eb9jFw" target="_blank" rel="noopener">▶ Watch on ReelShort</a>
+      </article>
+
+      <article class="card" data-drama-id="833409" data-network="dramacps">
+        <div class="meta-row">
+          <div><span class="badge b-app">DramaBox</span></div>
+          <button class="id-chip" onclick="copyId('833409')">ID: 833409 · Copy</button>
+        </div>
+        <h2 class="drama-title">Mafia Daddy's Forbidden Obsession</h2>
+        <p class="hook">Walked away from her cheating ex — straight into the arms of his ruthless billionaire father.</p>
+        <a class="cta secondary" data-drama-cta="833409" data-kind="p4_dramacps" href="https://r.reelsgo.tv/MgAp45Iz3E2G" target="_blank" rel="noopener">▶ Watch on DramaBox</a>
+      </article>
+    </div>
+
+    <div class="section-title">📺 Follow Velvet Twist</div>
+    <div class="channels">
+      <a class="ch-btn" href="https://www.youtube.com/@VelvetTwistShorts" target="_blank" rel="noopener">▶ YouTube Shorts</a>
+      <a class="ch-btn" href="https://www.tiktok.com/@wuzehui196" target="_blank" rel="noopener">♪ TikTok Clips</a>
+      <a class="ch-btn" href="https://www.instagram.com/mindfulnessstressrelief/" target="_blank" rel="noopener">◎ Instagram Reels</a>
+      <a class="ch-btn" href="https://www.facebook.com/profile.php?id=61597020617303" target="_blank" rel="noopener">f Facebook Reels</a>
+    </div>
+
+    <footer>Official partner links · Tap any Search ID to copy · Updated daily by Velvet Twist</footer>
+  </main>
+
+  <div id="toast" class="toast">Drama ID copied!</div>
+  <script>
+    (function () {
+      var params = new URLSearchParams(window.location.search);
+      var rawSrc = (params.get("src") || params.get("utm_source") || "").toLowerCase().replace(/[^a-z0-9_]/g, "");
+      if (!rawSrc) {
+        var ref = (document.referrer || "").toLowerCase();
+        if (ref.indexOf("instagram") !== -1) rawSrc = "ig";
+        else if (ref.indexOf("tiktok") !== -1) rawSrc = "tt";
+        else if (ref.indexOf("youtube") !== -1 || ref.indexOf("youtu.be") !== -1) rawSrc = "yt";
+        else if (ref.indexOf("facebook") !== -1 || ref.indexOf("fb.") !== -1) rawSrc = "fb";
+        else rawSrc = "bio";
+      }
+      var ctas = document.querySelectorAll("a[data-drama-cta]");
+      for (var i = 0; i < ctas.length; i++) {
+        var a = ctas[i];
+        var did = a.getAttribute("data-drama-cta");
+        var subid = "p4_" + rawSrc + "_" + did;
+        a.setAttribute("data-subid", subid);
+        if (a.href.indexOf("r.reelsgo.tv/") !== -1 && a.href.indexOf("sub_id=") === -1) {
+          a.href = a.href + (a.href.indexOf("?") === -1 ? "?" : "&") + "sub_id=" + encodeURIComponent(subid);
+        }
+        a.addEventListener("click", function (ev) {
+          var el = ev.currentTarget;
+          var payload = JSON.stringify({
+            kind: el.getAttribute("data-kind") || "p4_dramacps",
+            subid: el.getAttribute("data-subid") || "",
+            target: el.href,
+            page: "/velvet-twist-links/?src=" + rawSrc
+          });
+          try {
+            if (navigator.sendBeacon) {
+              navigator.sendBeacon("https://qibalancemeditation.com/api/outbound", payload);
+            } else {
+              fetch("https://qibalancemeditation.com/api/outbound", { method: "POST", body: payload, mode: "cors", keepalive: true }).catch(function () {});
+            }
+          } catch (_) {}
+        });
+      }
+
+      var searchInput = document.getElementById("drama-search");
+      var cards = Array.prototype.slice.call(document.querySelectorAll("article.card[data-drama-id]"));
+      function highlightAndFilter(q) {
+        var term = String(q || "").trim().toLowerCase().replace(/^#/, "");
+        cards.forEach(function (c) {
+          c.classList.remove("pinned-match");
+          if (!term) {
+            c.style.display = "";
+            return;
+          }
+          var id = (c.getAttribute("data-drama-id") || "").toLowerCase();
+          var text = (c.textContent || "").toLowerCase();
+          if (id === term || id.indexOf(term) !== -1 || text.indexOf(term) !== -1) {
+            c.style.display = "";
+            if (id === term) c.classList.add("pinned-match");
+          } else {
+            c.style.display = "none";
+          }
+        });
+      }
+      if (searchInput) {
+        searchInput.addEventListener("input", function () { highlightAndFilter(searchInput.value); });
+      }
+      var chips = document.querySelectorAll(".q-chip[data-jump]");
+      for (var j = 0; j < chips.length; j++) {
+        chips[j].addEventListener("click", function (ev) {
+          var targetId = ev.currentTarget.getAttribute("data-jump");
+          if (searchInput) {
+            if (searchInput.value === targetId) {
+              searchInput.value = "";
+              highlightAndFilter("");
+              ev.currentTarget.classList.remove("active");
+            } else {
+              for (var k = 0; k < chips.length; k++) chips[k].classList.remove("active");
+              ev.currentTarget.classList.add("active");
+              searchInput.value = targetId;
+              highlightAndFilter(targetId);
+            }
+          }
+        });
+      }
+      var initId = (params.get("id") || params.get("drama") || "").trim();
+      if (initId && searchInput) {
+        searchInput.value = initId;
+        highlightAndFilter(initId);
+        var exact = document.querySelector('article.card[data-drama-id="' + initId.replace(/[^0-9]/g, "") + '"]');
+        if (exact && exact.parentNode) exact.parentNode.insertBefore(exact, exact.parentNode.firstChild);
+      }
+    })();
+
+    function copyId(id) {
+      if (navigator.clipboard) navigator.clipboard.writeText(id).catch(function () {});
+      var t = document.getElementById("toast");
+      t.textContent = "Copied Drama ID: " + id;
+      t.classList.add("show");
+      setTimeout(function () { t.classList.remove("show"); }, 1800);
+    }
+  </script>
+</body>
+</html>
