@@ -289,12 +289,12 @@
 
       <article class="card" data-drama-id="897593" data-network="dramacps" data-aliases="dont mess with the five mafia brothers baby sister my five mafia brothers sienna corvino nico corvino vanessa 3m diamond bracelet ice water shortmax">
         <div class="meta-row">
-          <div><span class="badge b-app">ShortMax</span> <span class="badge b-free">Ep 1–8 Free</span></div>
+          <div><span class="badge b-hot">#4 VIRAL</span> <span class="badge b-app">ShortMax</span> <span class="badge b-free">Ep 1–7 Free</span></div>
           <button class="id-chip" onclick="copyId('897593')">ID: 897593 · Copy</button>
         </div>
         <h2 class="drama-title">Don't Mess With the Five Mafia Brothers' Baby Sister</h2>
         <p class="hook">Sienna Corvino is framed for stealing a $3M diamond — until her 5 billionaire Mafia brothers pull up outside.</p>
-        <a class="cta" data-drama-cta="897593" data-kind="p4_dramacps" href="https://r.reelsgo.tv/n7psVoiRG3h8" target="_blank" rel="noopener">▶ Watch Free Preview on ShortMax</a>
+        <a class="cta" data-drama-cta="897593" data-kind="p4_dramacps" href="https://r.reelsgo.tv/n7psVoiRG3h8" target="_blank" rel="noopener">▶ Watch Episode 8 &amp; Full Series on ShortMax</a>
       </article>
 
       <article class="card" data-drama-id="873706" data-network="dramacps" data-aliases="pregnant bride billionaire groom manhattan ceo marriage contract netshort">
@@ -532,10 +532,8 @@
           }
         });
       }
-      var hashRaw = (window.location.hash || "").replace(/^#/, "").trim();
-      var directId = (params.get("id") || params.get("drama") || (/^\d{5,8}$/.test(hashRaw) ? hashRaw : "")).replace(/[^0-9]/g, "");
-      if (directId) {
-        var exactCard = document.querySelector('article.card[data-drama-id="' + directId + '"]');
+      function applyDirectId(idStr) {
+        var exactCard = document.querySelector('article.card[data-drama-id="' + idStr + '"]');
         var spotBox = document.getElementById("spotlight-hero");
         var spotSlot = document.getElementById("spotlight-slot");
         var brandHero = document.getElementById("brand-hero");
@@ -545,11 +543,21 @@
           exactCard.classList.add("pinned-match");
           var ctaEl = exactCard.querySelector("a.cta");
           if (ctaEl) {
-            ctaEl.textContent = "▶ CONTINUE WATCHING NEXT EPISODE (OFFICIAL APP) →";
+            ctaEl.textContent = "▶ CONTINUE WATCHING NEXT EPISODE (OFFICIAL APP) ->";
           }
+          spotSlot.innerHTML = "";
           spotSlot.appendChild(exactCard);
         }
       }
+      var hashRaw = (window.location.hash || "").replace(/^#/, "").trim();
+      var directId = (params.get("id") || params.get("drama") || (/^\d{5,8}$/.test(hashRaw) ? hashRaw : "")).replace(/[^0-9]/g, "");
+      if (directId) {
+        applyDirectId(directId);
+      }
+      window.addEventListener("hashchange", function () {
+        var h = (window.location.hash || "").replace(/^#/, "").replace(/[^0-9]/g, "");
+        if (h) { applyDirectId(h); window.scrollTo({ top: 0, behavior: "smooth" }); }
+      });
       var initQuery = (params.get("q") || params.get("title") || "").trim();
       if (!directId && initQuery && searchInput) {
         searchInput.value = initQuery;
