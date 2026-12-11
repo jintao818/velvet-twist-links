@@ -184,65 +184,69 @@
       <span class="pill-live"><span class="dot"></span> Official Licensed Links · First 8 Episodes Free</span>
     </header>
 
-    <section class="finder-box" aria-label="Quick Drama ID Finder">
+    <section class="finder-box" aria-label="Quick Drama Title & ID Finder">
       <div class="finder-label">
-        <span>🔎 Saw a clip? Jump by Drama ID or Title</span>
-        <span class="free-note">✓ Instant Free Preview</span>
+        <span>🔎 Search by English Drama Title, Character, or ID</span>
+        <span class="free-note">✓ Instant Official Links</span>
       </div>
       <div class="finder-row">
-        <input id="drama-search" class="finder-input" type="search" inputmode="search" placeholder="Enter ID (e.g. 854469, 897593) or title..." autocomplete="off" />
+        <input id="drama-search" class="finder-input" type="search" inputmode="search" placeholder="Type title (e.g. President's Daughter, Her Ceremony) or ID..." autocomplete="off" />
+      </div>
+      <div id="search-status" style="display:none;margin-top:7px;font-size:11.5px;color:#34d399;justify-content:space-between;align-items:center;">
+        <span id="search-status-text"></span>
+        <button type="button" id="search-reset" class="q-chip" style="padding:2px 8px;">Show All</button>
       </div>
       <div class="finder-chips">
-        <button type="button" class="q-chip" data-jump="854469">#854469 President's Daughter</button>
-        <button type="button" class="q-chip" data-jump="897593">#897593 5 Mafia Brothers</button>
-        <button type="button" class="q-chip" data-jump="854465">#854465 Mating Day</button>
-        <button type="button" class="q-chip" data-jump="897601">#897601 $1B Mafia Don</button>
+        <button type="button" class="q-chip" data-jump="The President's Daughter Strikes Back">President's Daughter (#854469)</button>
+        <button type="button" class="q-chip" data-jump="Regret After They Chose Her Ceremony Over My Life">Her Ceremony Over My Life (#854465)</button>
+        <button type="button" class="q-chip" data-jump="A Billion to Leave">A Billion to Leave (#897601)</button>
+        <button type="button" class="q-chip" data-jump="Five Mafia Brothers">5 Mafia Brothers (#897593)</button>
       </div>
     </section>
 
     <div class="section-title">🔥 Trending Most-Watched Tonight</div>
     <div id="cards-primary">
-      <article class="card featured" data-drama-id="854469" data-network="dramacps">
+      <article class="card featured" data-drama-id="854469" data-network="dramacps" data-aliases="the presidents daughter strikes back miss kennedy white house gala engagement wedding seal of authority goodshort ep 11 ending">
         <div class="meta-row">
-          <div><span class="badge b-hot">#1 TRENDING</span> <span class="badge b-app">GoodShort</span> <span class="badge b-free">Ep 1–8 Free</span></div>
+          <div><span class="badge b-hot">#1 TRENDING</span> <span class="badge b-app">GoodShort</span> <span class="badge b-free">Ep 1–10 Free</span></div>
           <button class="id-chip" onclick="copyId('854469')">ID: 854469 · Copy</button>
         </div>
         <h2 class="drama-title">The President's Daughter Strikes Back</h2>
-        <p class="hook">Humiliated at her own White House engagement — she calls off the wedding and takes back everything.</p>
-        <a class="cta" data-drama-cta="854469" data-kind="p4_dramacps" href="https://r.reelsgo.tv/-ULR4WG9gE2L" target="_blank" rel="noopener">▶ Watch Free Preview on GoodShort</a>
+        <p class="hook">Humiliated at her own White House engagement — Miss Kennedy cancels the wedding and takes back everything.</p>
+        <a class="cta" data-drama-cta="854469" data-kind="p4_dramacps" href="https://r.reelsgo.tv/-ULR4WG9gE2L" target="_blank" rel="noopener">▶ Watch Episode 11 &amp; Full Series on GoodShort</a>
       </article>
 
-      <article class="card featured" data-drama-id="897593" data-network="dramacps">
+      <article class="card featured" data-drama-id="854465" data-network="dramacps" data-aliases="regret after they chose her ceremony over my life rejected on her mating day alpha kian luna werewolf beta slap lake house villa goodshort ep 7 ending">
         <div class="meta-row">
-          <div><span class="badge b-hot">#2 VIRAL</span> <span class="badge b-app">ShortMax</span> <span class="badge b-free">Ep 1–8 Free</span></div>
-          <button class="id-chip" onclick="copyId('897593')">ID: 897593 · Copy</button>
-        </div>
-        <h2 class="drama-title">Don't Mess With the Five Mafia Brothers' Baby Sister</h2>
-        <p class="hook">Framed for stealing a $3M diamond — until her 5 billionaire Mafia brothers pull up outside.</p>
-        <a class="cta" data-drama-cta="897593" data-kind="p4_dramacps" href="https://r.reelsgo.tv/n7psVoiRG3h8" target="_blank" rel="noopener">▶ Watch Free Preview on ShortMax</a>
-      </article>
-
-      <article class="card" data-drama-id="854465" data-network="dramacps">
-        <div class="meta-row">
-          <div><span class="badge b-app">GoodShort</span> <span class="badge b-free">Ep 1–8 Free</span></div>
+          <div><span class="badge b-hot">#2 VIRAL</span> <span class="badge b-app">GoodShort</span> <span class="badge b-free">Ep 1–6 Free</span></div>
           <button class="id-chip" onclick="copyId('854465')">ID: 854465 · Copy</button>
         </div>
-        <h2 class="drama-title">Rejected on Her Mating Day</h2>
-        <p class="hook">Arrived pregnant to her Luna bonding ceremony — only to see her Alpha mate crowning her sister.</p>
-        <a class="cta" data-drama-cta="854465" data-kind="p4_dramacps" href="https://r.reelsgo.tv/VF6776hiVQAQ" target="_blank" rel="noopener">▶ Watch Free Preview on GoodShort</a>
+        <h2 class="drama-title">Regret After They Chose Her Ceremony Over My Life</h2>
+        <p class="hook">Alpha Kian abandoned her at the mating ceremony — then realized too late what he destroyed. (Also searched: Rejected on Her Mating Day)</p>
+        <a class="cta" data-drama-cta="854465" data-kind="p4_dramacps" href="https://r.reelsgo.tv/VF6776hiVQAQ" target="_blank" rel="noopener">▶ Watch Episode 7 &amp; Full Series on GoodShort</a>
       </article>
 
-      <article class="card" data-drama-id="897601" data-network="dramacps">
+      <article class="card featured" data-drama-id="897601" data-network="dramacps" data-aliases="a billion to leave the don begs to stay scarlett winters ronan isaac 6 year old son facetime pool mafia don island shortmax ep 8 ending">
         <div class="meta-row">
-          <div><span class="badge b-app">ShortMax</span> <span class="badge b-free">Ep 1–8 Free</span></div>
+          <div><span class="badge b-hot">#3 HOT</span> <span class="badge b-app">ShortMax</span> <span class="badge b-free">Ep 1–7 Free</span></div>
           <button class="id-chip" onclick="copyId('897601')">ID: 897601 · Copy</button>
         </div>
         <h2 class="drama-title">A Billion to Leave, the Don Begs to Stay</h2>
-        <p class="hook">Paid $1B to walk away — 6 years later their 6-year-old son betrays his Mafia Don dad on FaceTime.</p>
-        <a class="cta" data-drama-cta="897601" data-kind="p4_dramacps" href="https://r.reelsgo.tv/n-m_TznWbgbT" target="_blank" rel="noopener">▶ Watch Free Preview on ShortMax</a>
+        <p class="hook">Scarlett took $1B to walk away — 6 years later her son Isaac betrays Mafia Don Ronan on FaceTime.</p>
+        <a class="cta" data-drama-cta="897601" data-kind="p4_dramacps" href="https://r.reelsgo.tv/n-m_TznWbgbT" target="_blank" rel="noopener">▶ Watch Episode 8 &amp; Full Series on ShortMax</a>
       </article>
 
-      <article class="card" data-drama-id="873706" data-network="dramacps">
+      <article class="card" data-drama-id="897593" data-network="dramacps" data-aliases="dont mess with the five mafia brothers baby sister my five mafia brothers sienna corvino nico corvino vanessa 3m diamond bracelet ice water shortmax">
+        <div class="meta-row">
+          <div><span class="badge b-app">ShortMax</span> <span class="badge b-free">Ep 1–8 Free</span></div>
+          <button class="id-chip" onclick="copyId('897593')">ID: 897593 · Copy</button>
+        </div>
+        <h2 class="drama-title">Don't Mess With the Five Mafia Brothers' Baby Sister</h2>
+        <p class="hook">Sienna Corvino is framed for stealing a $3M diamond — until her 5 billionaire Mafia brothers pull up outside.</p>
+        <a class="cta" data-drama-cta="897593" data-kind="p4_dramacps" href="https://r.reelsgo.tv/n7psVoiRG3h8" target="_blank" rel="noopener">▶ Watch Free Preview on ShortMax</a>
+      </article>
+
+      <article class="card" data-drama-id="873706" data-network="dramacps" data-aliases="pregnant bride billionaire groom manhattan ceo marriage contract netshort">
         <div class="meta-row">
           <div><span class="badge b-app">NetShort</span> <span class="badge b-free">Ep 1–8 Free</span></div>
           <button class="id-chip" onclick="copyId('873706')">ID: 873706 · Copy</button>
@@ -255,17 +259,17 @@
 
     <div class="section-title">🎬 Classic Fan Favorites</div>
     <div id="cards-secondary">
-      <article class="card" data-drama-id="9180736" data-network="rsboost">
+      <article class="card" data-drama-id="9180736" data-network="rsboost" data-aliases="the double life of my billionaire husband sebastian klein natalie reelshort full movie episode 1-49 ending">
         <div class="meta-row">
           <div><span class="badge b-app">ReelShort</span></div>
           <button class="id-chip" onclick="copyId('9180736')">ID: 9180736 · Copy</button>
         </div>
         <h2 class="drama-title">The Double Life of My Billionaire Husband</h2>
         <p class="hook">Married a "broke" stranger to save her family — unaware he owns the entire city.</p>
-        <a class="cta secondary" data-drama-cta="9180736" data-kind="p4_rsboost" href="https://reelslink.com/cps/eb9jFw" target="_blank" rel="noopener">▶ Watch on ReelShort</a>
+        <a class="cta secondary" data-drama-cta="9180736" data-kind="p4_rsboost" href="https://reelslink.com/cps/eb9jFw" target="_blank" rel="noopener">▶ Watch Full Series on ReelShort</a>
       </article>
 
-      <article class="card" data-drama-id="833409" data-network="dramacps">
+      <article class="card" data-drama-id="833409" data-network="dramacps" data-aliases="mafia daddys forbidden obsession dante vescari dramabox">
         <div class="meta-row">
           <div><span class="badge b-app">DramaBox</span></div>
           <button class="id-chip" onclick="copyId('833409')">ID: 833409 · Copy</button>
@@ -328,52 +332,159 @@
       }
 
       var searchInput = document.getElementById("drama-search");
+      var statusRow = document.getElementById("search-status");
+      var statusText = document.getElementById("search-status-text");
+      var resetBtn = document.getElementById("search-reset");
+      var cardsPrimary = document.getElementById("cards-primary");
       var cards = Array.prototype.slice.call(document.querySelectorAll("article.card[data-drama-id]"));
-      function highlightAndFilter(q) {
-        var term = String(q || "").trim().toLowerCase().replace(/^#/, "");
-        cards.forEach(function (c) {
-          c.classList.remove("pinned-match");
-          if (!term) {
-            c.style.display = "";
-            return;
-          }
-          var id = (c.getAttribute("data-drama-id") || "").toLowerCase();
-          var text = (c.textContent || "").toLowerCase();
-          if (id === term || id.indexOf(term) !== -1 || text.indexOf(term) !== -1) {
-            c.style.display = "";
-            if (id === term) c.classList.add("pinned-match");
-          } else {
-            c.style.display = "none";
-          }
-        });
+      var originalHome = cards.map(function (c) { return { card: c, parent: c.parentNode }; });
+
+      var STOP_WORDS = {
+        ep: 1, episode: 1, episodes: 1, full: 1, movie: 1, drama: 1, story: 1,
+        ending: 1, part: 1, watch: 1, free: 1, where: 1, to: 1, online: 1,
+        dailymotion: 1, reddit: 1, youtube: 1, tiktok: 1, app: 1, link: 1,
+        the: 1, a: 1, an: 1, of: 1, in: 1, on: 1, for: 1
+      };
+
+      function normStr(s) {
+        return String(s || "")
+          .toLowerCase()
+          .replace(/['’`]/g, "")
+          .replace(/[^a-z0-9]+/g, " ")
+          .trim();
       }
+
+      function editDist1(a, b) {
+        if (a === b) return true;
+        var la = a.length, lb = b.length;
+        if (Math.abs(la - lb) > 1 || Math.min(la, lb) < 4) return false;
+        var i = 0, j = 0, diff = 0;
+        while (i < la && j < lb) {
+          if (a[i] === b[j]) { i++; j++; }
+          else {
+            diff++;
+            if (diff > 1) return false;
+            if (la > lb) i++;
+            else if (lb > la) j++;
+            else { i++; j++; }
+          }
+        }
+        return diff + (la - i) + (lb - j) <= 1;
+      }
+
+      function scoreCard(card, rawQuery) {
+        var normQ = normStr(rawQuery);
+        if (!normQ) return 1;
+        var digitsOnly = rawQuery.replace(/[^0-9]/g, "");
+        var id = (card.getAttribute("data-drama-id") || "").toLowerCase();
+        if (digitsOnly && id === digitsOnly) return 1000;
+        if (digitsOnly && digitsOnly.length >= 3 && id.indexOf(digitsOnly) !== -1) return 600;
+
+        var titleNorm = normStr(card.querySelector(".drama-title")?.textContent || "");
+        var aliasNorm = normStr(card.getAttribute("data-aliases") || "");
+        var fullNorm = normStr(card.textContent || "") + " " + aliasNorm;
+        var hayWords = fullNorm.split(" ").filter(Boolean);
+
+        if (titleNorm === normQ) return 950;
+        if (titleNorm.indexOf(normQ) !== -1) return 800;
+        if (fullNorm.indexOf(normQ) !== -1) return 550;
+
+        var rawTokens = normQ.split(" ").filter(Boolean);
+        var tokens = rawTokens.filter(function (t) { return !STOP_WORDS[t] || t.length >= 4; });
+        if (!tokens.length) tokens = rawTokens;
+
+        var matched = 0;
+        var score = 0;
+        for (var i = 0; i < tokens.length; i++) {
+          var tok = tokens[i];
+          if (id === tok || (tok.length >= 3 && id.indexOf(tok) !== -1)) {
+            matched++; score += 260; continue;
+          }
+          if (titleNorm.indexOf(tok) !== -1) {
+            matched++; score += 140; continue;
+          }
+          if (fullNorm.indexOf(tok) !== -1) {
+            matched++; score += 90; continue;
+          }
+          var fuzzyHit = false;
+          for (var w = 0; w < hayWords.length; w++) {
+            if (editDist1(tok, hayWords[w])) { fuzzyHit = true; break; }
+          }
+          if (fuzzyHit) {
+            matched++; score += 65;
+          }
+        }
+        if (matched === 0) return 0;
+        var ratio = matched / tokens.length;
+        if (tokens.length >= 2 && ratio < 0.5) return 0;
+        return score + Math.round(ratio * 200);
+      }
+
+      function highlightAndFilter(q) {
+        var raw = String(q || "").trim().replace(/^#/, "");
+        if (!raw) {
+          originalHome.forEach(function (item) {
+            item.card.classList.remove("pinned-match");
+            item.card.style.display = "";
+            if (item.parent) item.parent.appendChild(item.card);
+          });
+          if (statusRow) statusRow.style.display = "none";
+          return;
+        }
+        var scored = cards.map(function (c) { return { card: c, score: scoreCard(c, raw) }; });
+        scored.sort(function (a, b) { return b.score - a.score; });
+        var hits = scored.filter(function (x) { return x.score > 0; });
+        scored.forEach(function (x) {
+          x.card.classList.remove("pinned-match");
+          x.card.style.display = x.score > 0 ? "" : "none";
+        });
+        if (hits.length > 0 && cardsPrimary) {
+          hits[0].card.classList.add("pinned-match");
+          for (var h = hits.length - 1; h >= 0; h--) {
+            cardsPrimary.insertBefore(hits[h].card, cardsPrimary.firstChild);
+          }
+        }
+        if (statusRow && statusText) {
+          statusRow.style.display = "flex";
+          statusText.textContent = hits.length > 0
+            ? ("✓ Found " + hits.length + " matching official " + (hits.length === 1 ? "series" : "series"))
+            : "No exact match — try a shorter title word or 6-digit Drama ID";
+        }
+      }
+
       if (searchInput) {
         searchInput.addEventListener("input", function () { highlightAndFilter(searchInput.value); });
+      }
+      if (resetBtn) {
+        resetBtn.addEventListener("click", function () {
+          if (searchInput) searchInput.value = "";
+          var chipsAll = document.querySelectorAll(".q-chip[data-jump]");
+          for (var c = 0; c < chipsAll.length; c++) chipsAll[c].classList.remove("active");
+          highlightAndFilter("");
+        });
       }
       var chips = document.querySelectorAll(".q-chip[data-jump]");
       for (var j = 0; j < chips.length; j++) {
         chips[j].addEventListener("click", function (ev) {
-          var targetId = ev.currentTarget.getAttribute("data-jump");
+          var targetVal = ev.currentTarget.getAttribute("data-jump");
           if (searchInput) {
-            if (searchInput.value === targetId) {
+            if (searchInput.value === targetVal) {
               searchInput.value = "";
               highlightAndFilter("");
               ev.currentTarget.classList.remove("active");
             } else {
               for (var k = 0; k < chips.length; k++) chips[k].classList.remove("active");
               ev.currentTarget.classList.add("active");
-              searchInput.value = targetId;
-              highlightAndFilter(targetId);
+              searchInput.value = targetVal;
+              highlightAndFilter(targetVal);
             }
           }
         });
       }
-      var initId = (params.get("id") || params.get("drama") || "").trim();
-      if (initId && searchInput) {
-        searchInput.value = initId;
-        highlightAndFilter(initId);
-        var exact = document.querySelector('article.card[data-drama-id="' + initId.replace(/[^0-9]/g, "") + '"]');
-        if (exact && exact.parentNode) exact.parentNode.insertBefore(exact, exact.parentNode.firstChild);
+      var initQuery = (params.get("id") || params.get("drama") || params.get("q") || params.get("title") || "").trim();
+      if (initQuery && searchInput) {
+        searchInput.value = initQuery;
+        highlightAndFilter(initQuery);
       }
     })();
 
