@@ -57,6 +57,16 @@
       color: #a7f3d0; font-size: 11.5px; font-weight: 800;
       padding: 6px 12px; border-radius: 10px 10px 0 0; letter-spacing: 0.4px;
     }
+    .series-chain {
+      display: flex; align-items: center; gap: 6px; flex-wrap: wrap;
+      font-size: 11px; font-weight: 700; color: #ffe7b8;
+      background: rgba(230, 193, 108, 0.12);
+      border: 1px dashed rgba(230, 193, 108, 0.45);
+      border-radius: 8px; padding: 5px 9px; margin-bottom: 10px;
+    }
+    .series-chain .step-now {
+      background: #e12648; color: #fff; padding: 1px 6px; border-radius: 5px; font-size: 10.5px;
+    }
     #spotlight-hero .card {
       border-radius: 0 0 16px 16px;
       border-top: none;
@@ -228,7 +238,7 @@
 
     <section id="spotlight-hero" aria-label="Direct Drama Match">
       <div class="spotlight-banner">
-        <span>⚡ EXACT DRAMA MATCHED · ZERO SEARCHING</span>
+        <span id="spotlight-banner-text">⚡ PART 1 → PART 2 → UNLOCK FULL EPISODES</span>
         <span>OFFICIAL APP</span>
       </div>
       <div id="spotlight-slot"></div>
@@ -248,16 +258,27 @@
         <button type="button" id="search-reset" class="q-chip" style="padding:2px 8px;">Show All</button>
       </div>
       <div class="finder-chips">
+        <button type="button" class="q-chip" data-jump="The President's Daughter Strikes Back">🔥 #1 President's Daughter (#854469)</button>
+        <button type="button" class="q-chip" data-jump="Mafia Daddy's Forbidden Obsession">Mafia Daddy (#833409)</button>
         <button type="button" class="q-chip" data-jump="This Time, I Won't Beg for His Mark">Won't Beg for His Mark (#854464)</button>
         <button type="button" class="q-chip" data-jump="My Stepmother, My Ex-Girlfriend">Stepmother, Ex-GF (#854461)</button>
         <button type="button" class="q-chip" data-jump="Captive Princess 2">Captive Princess 2 (#674646)</button>
-        <button type="button" class="q-chip" data-jump="Mafia Daddy's Forbidden Obsession">Mafia Daddy (#833409)</button>
-        <button type="button" class="q-chip" data-jump="The President's Daughter Strikes Back">President's Daughter (#854469)</button>
       </div>
     </section>
 
     <div class="section-title">🔥 Trending Most-Watched Tonight</div>
     <div id="cards-primary">
+      <article class="card featured" data-drama-id="854469" data-network="dramacps" data-aliases="the presidents daughter strikes back miss kennedy cynthia piper derek white house gala engagement wedding seal of authority first family photo ambush part 1 part 2 goodshort ep 11 ending">
+        <div class="meta-row">
+          <div><span class="badge b-hot">🔥 #1 SERIALIZED HIT</span> <span class="badge b-app">GoodShort</span> <span class="badge b-free">Ep 1–10 Free</span></div>
+          <button class="id-chip" onclick="copyId('854469')">ID: 854469 · Copy</button>
+        </div>
+        <h2 class="drama-title">The President's Daughter Strikes Back</h2>
+        <div class="series-chain"><span>Part 1: Gala Betrayal</span> → <span>Part 2: First Family &amp; Ambush</span> → <span class="step-now">UNLOCK EP.11 NOW</span></div>
+        <p class="hook">Derek pushed Cynthia out of the White House First Family photo for Piper — seconds later gunshots erupt and her parents scream her name.</p>
+        <a class="cta" data-drama-cta="854469" data-kind="p4_dramacps" href="https://r.reelsgo.tv/-ULR4WG9gE2L" target="_blank" rel="noopener">▶ Watch Episode 11 &amp; Full Series on GoodShort</a>
+      </article>
+
       <article class="card featured" data-drama-id="854464" data-network="dramacps" data-aliases="this time i wont beg for his mark this time i won't beg for his mark serena adrian ivy rowan helena blackwood alpha luna werewolf wolfsbane wine mate bond rebirth goodshort ep 7 ending full episode novel reddit dailymotion">
         <div class="meta-row">
           <div><span class="badge b-hot">#1 US WEREWOLF</span> <span class="badge b-app">GoodShort</span> <span class="badge b-free">Ep 1–6 Free</span></div>
@@ -296,16 +317,6 @@
         <h2 class="drama-title">Mafia Daddy's Forbidden Obsession</h2>
         <p class="hook">Walked away from her cheating ex — straight into the arms of ruthless Mafia Don Dante Vescari.</p>
         <a class="cta" data-drama-cta="833409" data-kind="p4_dramacps" href="https://r.reelsgo.tv/MgAp45Iz3E2G" target="_blank" rel="noopener">▶ Watch Episode 9 &amp; Full Series on DramaBox</a>
-      </article>
-
-      <article class="card featured" data-drama-id="854469" data-network="dramacps" data-aliases="the presidents daughter strikes back miss kennedy piper derek white house gala engagement wedding seal of authority goodshort ep 11 ending">
-        <div class="meta-row">
-          <div><span class="badge b-hot">#3 TRENDING</span> <span class="badge b-app">GoodShort</span> <span class="badge b-free">Ep 1–10 Free</span></div>
-          <button class="id-chip" onclick="copyId('854469')">ID: 854469 · Copy</button>
-        </div>
-        <h2 class="drama-title">The President's Daughter Strikes Back</h2>
-        <p class="hook">Humiliated at her own White House engagement — Miss Kennedy cancels the wedding and takes back everything.</p>
-        <a class="cta" data-drama-cta="854469" data-kind="p4_dramacps" href="https://r.reelsgo.tv/-ULR4WG9gE2L" target="_blank" rel="noopener">▶ Watch Episode 11 &amp; Full Series on GoodShort</a>
       </article>
 
       <article class="card featured" data-drama-id="854465" data-network="dramacps" data-aliases="regret after they chose her ceremony over my life rejected on her mating day alpha kian luna werewolf beta slap lake house villa goodshort ep 7 ending">
@@ -568,13 +579,20 @@
         var spotBox = document.getElementById("spotlight-hero");
         var spotSlot = document.getElementById("spotlight-slot");
         var brandHero = document.getElementById("brand-hero");
+        var bannerText = document.getElementById("spotlight-banner-text");
+        var partParam = (params.get("part") || "").replace(/[^0-9]/g, "");
         if (exactCard && spotBox && spotSlot) {
           if (brandHero) brandHero.classList.add("compact-mode");
           spotBox.classList.add("active");
           exactCard.classList.add("pinned-match");
+          if (bannerText) {
+            bannerText.textContent = partParam
+              ? ("⚡ PART " + partParam + " CLIFFHANGER · CONTINUE FULL EPISODES")
+              : "⚡ PART 1 → PART 2 → UNLOCK FULL EPISODES";
+          }
           var ctaEl = exactCard.querySelector("a.cta");
           if (ctaEl) {
-            ctaEl.textContent = "▶ CONTINUE WATCHING NEXT EPISODE (OFFICIAL APP) ->";
+            ctaEl.textContent = "▶ CONTINUE AFTER PART " + (partParam || "2") + " (UNLOCK FULL EPISODES) ->";
           }
           spotSlot.innerHTML = "";
           spotSlot.appendChild(exactCard);
