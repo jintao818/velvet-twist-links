@@ -238,7 +238,7 @@
 
     <section id="spotlight-hero" aria-label="Direct Drama Match">
       <div class="spotlight-banner">
-        <span id="spotlight-banner-text">⚡ PART 1 → PART 2 → UNLOCK FULL EPISODES</span>
+        <span id="spotlight-banner-text">⚡ PART 1 → PART 2 → PART 3 → UNLOCK FULL EPISODES</span>
         <span>OFFICIAL APP</span>
       </div>
       <div id="spotlight-slot"></div>
@@ -268,14 +268,14 @@
 
     <div class="section-title">🔥 Trending Most-Watched Tonight</div>
     <div id="cards-primary">
-      <article class="card featured" data-drama-id="854469" data-network="dramacps" data-aliases="the presidents daughter strikes back miss kennedy cynthia piper derek white house gala engagement wedding seal of authority first family photo ambush part 1 part 2 goodshort ep 11 ending">
+      <article class="card featured" data-drama-id="854469" data-network="dramacps" data-aliases="the presidents daughter strikes back miss kennedy cynthia piper derek white house gala engagement wedding seal of authority first family photo ambush part 1 part 2 part 3 gala shutdown goodshort ep 11 ending">
         <div class="meta-row">
           <div><span class="badge b-hot">🔥 #1 SERIALIZED HIT</span> <span class="badge b-app">GoodShort</span> <span class="badge b-free">Ep 1–10 Free</span></div>
           <button class="id-chip" onclick="copyId('854469')">ID: 854469 · Copy</button>
         </div>
         <h2 class="drama-title">The President's Daughter Strikes Back</h2>
-        <div class="series-chain"><span>Part 1: Gala Betrayal</span> → <span>Part 2: First Family &amp; Ambush</span> → <span class="step-now">UNLOCK EP.11 NOW</span></div>
-        <p class="hook">Derek pushed Cynthia out of the White House First Family photo for Piper — seconds later gunshots erupt and her parents scream her name.</p>
+        <div class="series-chain"><span>Part 1: Ambush</span> → <span>Part 2: First Family</span> → <span>Part 3: Gala Shutdown</span> → <span class="step-now">UNLOCK EP.11 NOW</span></div>
+        <p class="hook">Derek demanded Cynthia announce their engagement at the White House gala — then the President publicly shut him down in front of every guest.</p>
         <a class="cta" data-drama-cta="854469" data-kind="p4_dramacps" href="https://r.reelsgo.tv/-ULR4WG9gE2L" target="_blank" rel="noopener">▶ Watch Episode 11 &amp; Full Series on GoodShort</a>
       </article>
 
@@ -588,11 +588,11 @@
           if (bannerText) {
             bannerText.textContent = partParam
               ? ("⚡ PART " + partParam + " CLIFFHANGER · CONTINUE FULL EPISODES")
-              : "⚡ PART 1 → PART 2 → UNLOCK FULL EPISODES";
+              : "⚡ PART 1 → PART 2 → PART 3 → UNLOCK FULL EPISODES";
           }
           var ctaEl = exactCard.querySelector("a.cta");
           if (ctaEl) {
-            ctaEl.textContent = "▶ CONTINUE AFTER PART " + (partParam || "2") + " (UNLOCK FULL EPISODES) ->";
+            ctaEl.textContent = "▶ CONTINUE AFTER PART " + (partParam || "3") + " (UNLOCK FULL EPISODES) ->";
           }
           spotSlot.innerHTML = "";
           spotSlot.appendChild(exactCard);
