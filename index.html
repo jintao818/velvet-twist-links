@@ -279,6 +279,17 @@
         <a class="cta" data-drama-cta="854469" data-kind="p4_dramacps" href="https://r.reelsgo.tv/-ULR4WG9gE2L" target="_blank" rel="noopener">▶ Watch Episode 11 &amp; Full Series on GoodShort</a>
       </article>
 
+      <article class="card featured" data-drama-id="833409" data-network="dramacps" data-aliases="mafia daddys forbidden obsession dante vescari mia ryan marchetti casino three seconds disappear part 1 part 2 dramabox ep 8 ep 9 ending full drama">
+        <div class="meta-row">
+          <div><span class="badge b-hot">🔥 #2 SERIALIZED HIT</span> <span class="badge b-app">DramaBox</span> <span class="badge b-free">Ep 1–8 Free</span></div>
+          <button class="id-chip" onclick="copyId('833409')">ID: 833409 · Copy</button>
+        </div>
+        <h2 class="drama-title">Mafia Daddy's Forbidden Obsession</h2>
+        <div class="series-chain"><span>Part 1: Casino Claim</span> → <span>Part 2: "Three Seconds"</span> → <span class="step-now">UNLOCK EP.9 NOW</span></div>
+        <p class="hook">"Three seconds. Disappear. Now." — Ruthless Mafia Don Dante Vescari steps in when his son raises a hand to Mia, then claims her as his own.</p>
+        <a class="cta" data-drama-cta="833409" data-kind="p4_dramacps" href="https://r.reelsgo.tv/MgAp45Iz3E2G" target="_blank" rel="noopener">▶ Watch Episode 9 &amp; Full Series on DramaBox</a>
+      </article>
+
       <article class="card featured" data-drama-id="854464" data-network="dramacps" data-aliases="this time i wont beg for his mark this time i won't beg for his mark serena adrian ivy rowan helena blackwood alpha luna werewolf wolfsbane wine mate bond rebirth goodshort ep 7 ending full episode novel reddit dailymotion">
         <div class="meta-row">
           <div><span class="badge b-hot">#1 US WEREWOLF</span> <span class="badge b-app">GoodShort</span> <span class="badge b-free">Ep 1–6 Free</span></div>
@@ -307,16 +318,6 @@
         <h2 class="drama-title">Captive Princess 2</h2>
         <p class="hook">Disowned by her father and cast out for Isabella — then Mafia heir Vincent finds Sophia homeless in Central Park before her wedding. (Also titled: Princess in Captivity)</p>
         <a class="cta" data-drama-cta="674646" data-kind="p4_dramacps" href="https://r.reelsgo.tv/BfBN9dcJdIV5" target="_blank" rel="noopener">▶ Watch Episode 7 &amp; Full Series on GoodShort</a>
-      </article>
-
-      <article class="card featured" data-drama-id="833409" data-network="dramacps" data-aliases="mafia daddys forbidden obsession dante vescari marchetti dramabox ep 8 ep 9 ending full drama">
-        <div class="meta-row">
-          <div><span class="badge b-hot">#2 US TOP</span> <span class="badge b-app">DramaBox</span> <span class="badge b-free">Ep 1–8 Free</span></div>
-          <button class="id-chip" onclick="copyId('833409')">ID: 833409 · Copy</button>
-        </div>
-        <h2 class="drama-title">Mafia Daddy's Forbidden Obsession</h2>
-        <p class="hook">Walked away from her cheating ex — straight into the arms of ruthless Mafia Don Dante Vescari.</p>
-        <a class="cta" data-drama-cta="833409" data-kind="p4_dramacps" href="https://r.reelsgo.tv/MgAp45Iz3E2G" target="_blank" rel="noopener">▶ Watch Episode 9 &amp; Full Series on DramaBox</a>
       </article>
 
       <article class="card featured" data-drama-id="854465" data-network="dramacps" data-aliases="regret after they chose her ceremony over my life rejected on her mating day alpha kian luna werewolf beta slap lake house villa goodshort ep 7 ending">
@@ -585,14 +586,17 @@
           if (brandHero) brandHero.classList.add("compact-mode");
           spotBox.classList.add("active");
           exactCard.classList.add("pinned-match");
+          var defaultPart = idStr === "833409" ? "2" : "4";
           if (bannerText) {
             bannerText.textContent = partParam
               ? ("⚡ PART " + partParam + " CLIFFHANGER · CONTINUE FULL EPISODES")
-              : "⚡ PART 1 → PART 2 → PART 3 → PART 4 → UNLOCK FULL EPISODES";
+              : (idStr === "833409"
+                  ? "⚡ PART 1 → PART 2 → UNLOCK EPISODE 9 ON DRAMABOX"
+                  : "⚡ PART 1 → PART 2 → PART 3 → PART 4 → UNLOCK FULL EPISODES");
           }
           var ctaEl = exactCard.querySelector("a.cta");
           if (ctaEl) {
-            ctaEl.textContent = "▶ CONTINUE AFTER PART " + (partParam || "4") + " (UNLOCK FULL EPISODES) ->";
+            ctaEl.textContent = "▶ CONTINUE AFTER PART " + (partParam || defaultPart) + " (UNLOCK FULL EPISODES) ->";
           }
           spotSlot.innerHTML = "";
           spotSlot.appendChild(exactCard);
